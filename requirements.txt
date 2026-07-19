@@ -1,0 +1,16 @@
+# ── Core dashboard ──────────────────────────────────────────────
+streamlit>=1.35.0
+plotly>=5.22.0
+
+# ── Data & math ─────────────────────────────────────────────────
+numpy>=1.26.0
+pandas>=2.2.0
+scipy>=1.13.0
+
+# ── Interactive Brokers API ──────────────────────────────────────
+# Install from IB website OR via pip (community re-package):
+ibapi>=9.81.1.post1
+# If the above fails, use: pip install ib_insync  (alternative)
+
+# ── Optional: faster numerics ───────────────────────────────────
+# numba>=0.59.0   # uncomment for faster BS calculations
